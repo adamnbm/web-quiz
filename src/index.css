@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-green: #1a472a;
+  --color-forest-dark: #0f2c1a;
+  --color-leaf-green: #2d5a27;
+  --color-leaf-light: #4caf50;
+  --color-brown-base: #8b5a2b;
+  --color-brown-dark: #5c3a21;
+  --color-beige-base: #f5f5dc;
+  --color-beige-dark: #e8e8c8;
+}
+
+@layer base {
+  :root {
+    font-family: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+    color: var(--color-forest-dark);
+    background-color: var(--color-beige-base);
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+  }
+}
+
+.glass-panel {
+  @apply bg-white/30 backdrop-blur-md border border-white/40 shadow-xl;
+}
